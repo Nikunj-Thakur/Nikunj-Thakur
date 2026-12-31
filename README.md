@@ -86,12 +86,17 @@ All implemented from scratch unless noted. Each repo has a README with plots and
 **Tooling:** Git · Jenkins · GitLab CI · BrowserStack · Charles Proxy · MITM Proxy
 **Cloud:** AWS Certified Cloud Practitioner · Microsoft Certified: Azure Fundamentals
 
-## 📊 GitHub stats
+## 📊 GitHub activity
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Nikunj-Thakur&show_icons=true&theme=default&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nikunj-Thakur&layout=compact&hide_border=true" />
+  <img src="https://img.shields.io/github/followers/Nikunj-Thakur?style=for-the-badge&logo=github&label=Followers" />
+  <img src="https://komarev.com/ghpvc/?username=Nikunj-Thakur&style=for-the-badge&label=Profile+views" />
 </p>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/Nikunj-Thakur" alt="Nikunj's GitHub contribution graph" />
+</p>
+
 
 ## 📫 Let's connect
 
