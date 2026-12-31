@@ -20,7 +20,7 @@
 
 I work as a Senior QA Automation Engineer at **NatWest Group**, with a background in **Banking, Payments (CHAPS, BACS, Faster Payments, SWIFT, ISO 20022) and Healthcare (NHS)**. I've spent over a decade building automation frameworks and thinking carefully about what can go wrong.
 
-Alongside that, I'm studying and building machine learning from the ground up. My approach is simple: **implement the algorithm myself first, then reach for the library.** Every project below is documented with a README, plots and an honest note on its limitations.
+Alongside that, I design, build and evaluate machine learning models from first principles, across regression, classification, neural networks, tree ensembles, clustering, anomaly detection and recommender systems. My approach is simple: **implement the algorithm myself first, then reach for the library.** Every project below is documented with a README, plots and an honest note on its limitations.
 
 Why this combination is useful: models fail in ways that look a lot like software bugs, such as bad data, silent numerical issues and misleading metrics. Testing instincts transfer directly.
 
