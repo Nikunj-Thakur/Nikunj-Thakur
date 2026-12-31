@@ -95,7 +95,7 @@ All implemented from scratch unless noted. Each repo has a README with plots and
 
 ## 📫 Let's connect
 
-- 💼 LinkedIn: [YOUR LINKEDIN URL HERE]
+- 💼 LinkedIn: https://www.linkedin.com/in/nikunj-thakur/
 - 📝 I post weekly about what I'm learning, mistakes included
 
 <p align="center"><i>"Build it from scratch, then understand why the library works."</i></p>
